@@ -1,9 +1,9 @@
 # UMacau-Person-reID-Practical
 [![Readme-EN](https://img.shields.io/badge/README-English-green.svg)](https://github.com/layumi/Person_reID_baseline_pytorch/tree/master/tutorial)    [![Readme-CN](https://img.shields.io/badge/README-中文-green.svg)](https://zhuanlan.zhihu.com/p/50387521) 
 
-By [Zhedong Zheng](http://zdzheng.xyz/)
+By [Zhedong Zheng](https://zdzheng.xyz/)
 
-This is a [University of Macau](https://www.cis.um.edu.mo/) computer vision practical, authored by Zhedong Zheng.
+This is a computer vision practical of the [AIGC-DL Lab](https://zdzheng.xyz/team/), University of Macau, authored by Zhedong Zheng.
 The practical explores the basis of learning pedestrian features. In this practical, we will learn to build a simple person re-ID system step by step. (8 min read) :+1: **Any suggestion is welcomed.**
 
 ![](https://github.com/layumi/Person_reID_baseline_pytorch/blob/master/show.webp)
