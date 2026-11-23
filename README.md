@@ -6,6 +6,8 @@
 [![Citations](https://img.shields.io/badge/Citations-2500%2B-brightgreen)](https://scholar.google.com/scholar?cites=270746001988088124)
 [![Stars](https://img.shields.io/github/stars/layumi/Person_reID_baseline_pytorch)](https://github.com/layumi/Person_reID_baseline_pytorch/stargazers)
 
+<p align="center">Maintained by <a href="https://www.zdzheng.xyz">Zhedong Zheng (郑哲东)</a>, AIGC-DL Lab, University of Macau</p>
+
 A tiny, friendly, strong baseline code for Object-reID (based on [pytorch](https://pytorch.org)) since 2017.
 
 - **Strong.** It is consistent with the new baseline result in several top-conference works, e.g., [Joint Discriminative and Generative Learning for Person Re-identification(CVPR19)](https://arxiv.org/abs/1904.07223), [Beyond Part Models: Person Retrieval with Refined Part Pooling(ECCV18)](https://arxiv.org/abs/1711.09349), [Camera Style Adaptation for Person Re-identification(CVPR18)](https://arxiv.org/abs/1711.10295). We arrived Rank@1=88.24%, mAP=70.68% only with softmax loss. 
